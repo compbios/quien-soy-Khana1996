@@ -35,7 +35,8 @@
 - **SPSS** – *manejo avanzado*  
 - Microsoft Word – avanzado  
 - PowerPoint – avanzado  
-- Excel – intermedio  
+- Excel – intermedio
+- Suit de Microsoft Office  
 
 ---
 
